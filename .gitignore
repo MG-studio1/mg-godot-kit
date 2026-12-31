@@ -1,0 +1,18 @@
+# Godot 4+ specific ignores
+.godot/
+*.translation
+
+# Imported assets / build artifacts
+export_presets.cfg
+*.console
+*.apk
+*.aab
+*.ipa
+*.x86_64
+*.pck
+*.zip
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/*.code-workspace
